@@ -104,16 +104,17 @@ ul {
 
 /* completed label style */
 .item .label.done {
-  text-decoration: line-through; /* Line through text effect */
+  color: var(--muted);
+  text-decoration: line-through;
 }
 
 /* delete button */
 .delete {
   padding: 6px 8px;
-  background: #ff0055; /* The red color for delete button */
-  color: #ffffff; /* A lighter red for the text */
-  border: 1px solid #3a2a30; /* A darker red for the border */
+  background: #ff0055;
+  color: #ffffff;
+  border: 1px solid #3a2a30;
   border-radius: 8px;
-  cursor: pointer; /* changes the cursor to a pointer while hovering */
+  cursor: pointer;
   font-size: 12px;
 }
